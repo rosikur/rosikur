@@ -1,13 +1,13 @@
 {
- "key": "19534e0f",
+ "key": "9f6f509e",
  "stars": 12,
- "contributions": 267,
+ "contributions": 268,
  "repos": 26,
  "followers": 1,
  "languages": [
   [
    "HTML",
-   4375779
+   4376834
   ],
   [
    "C++",
@@ -19,11 +19,11 @@
   ],
   [
    "JavaScript",
-   11817
+   14890
   ],
   [
    "CSS",
-   8353
+   9003
   ],
   [
    "C",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 2,
+    "c": 3,
     "day": 20,
     "today": true
    },
@@ -298,7 +298,7 @@
    "text": "A Website that guesses your next project for u!",
    "fork": false,
    "stars": 0,
-   "language": "HTML",
+   "language": "JavaScript",
    "topics": []
   },
   {
