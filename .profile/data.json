@@ -1,5 +1,5 @@
 {
- "key": "4cda8702",
+ "key": "ccd19bc3",
  "stars": 12,
  "contributions": 277,
  "repos": 27,
@@ -133,9 +133,13 @@
    {
     "c": 1,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
